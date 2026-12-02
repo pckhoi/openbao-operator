@@ -2,6 +2,19 @@
 
 Release notes are generated and maintained via **release-please** based on **Conventional Commits**.
 
+## [0.7.1](https://github.com/kubebao/openbao-operator/compare/0.7.0...0.7.1) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** patch minimatch in release tooling ([#992](https://github.com/kubebao/openbao-operator/issues/992)) ([1a1e1a5](https://github.com/kubebao/openbao-operator/commit/1a1e1a5f6d1aee373ea05b1d05dd3bc0a6c3cf49))
+* **upgrade:** preserve rolling completion until version is published ([#987](https://github.com/kubebao/openbao-operator/issues/987)) ([a328822](https://github.com/kubebao/openbao-operator/commit/a328822d5eba43b6d4ee43a42c949a4aa545d1b9))
+
+
+### Performance Improvements
+
+* **upgrade:** combine final voter rollout confirmation ([#993](https://github.com/kubebao/openbao-operator/issues/993)) ([e0a1f64](https://github.com/kubebao/openbao-operator/commit/e0a1f6439597402d2d99805b6fd78a63a6eda8fc))
+
 ## [0.7.0](https://github.com/kubebao/openbao-operator/compare/0.6.3...0.7.0) (2026-11-22)
 
 ### ⚠ BREAKING CHANGES
