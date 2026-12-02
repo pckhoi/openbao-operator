@@ -2,6 +2,13 @@
 
 Release notes are generated and maintained via **release-please** based on **Conventional Commits**.
 
+## [0.7.1](https://github.com/kubebao/openbao-operator/compare/0.7.0...0.7.1) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** patch minimatch in 0.7 release tooling ([#1000](https://github.com/kubebao/openbao-operator/issues/1000)) ([9661625](https://github.com/kubebao/openbao-operator/commit/96616251169f8123b8054b8ffb4c83c05d5c6c83))
+
 ## [0.7.0](https://github.com/kubebao/openbao-operator/compare/0.6.3...0.7.0) (2026-11-22)
 
 ### ⚠ BREAKING CHANGES
